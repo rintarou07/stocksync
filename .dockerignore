@@ -1,0 +1,13 @@
+.venv
+__pycache__
+*.pyc
+.pytest_cache
+.env
+.git
+data/*.db
+data/*.db-wal
+data/*.db-shm
+config/service_account.json
+logs
+*.xlsx
+*.csv
